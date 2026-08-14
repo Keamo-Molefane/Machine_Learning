@@ -67,7 +67,11 @@ After activation, `(.venv)` should appear at the beginning of the terminal.
 Install the packages listed in `requirements.txt`
 
 ## 6. Run the Program
-
+Run the Python program using:
+```bash
+python simple_ml.py
+```
+---
 The program will:
 
 1. Load the example data.
